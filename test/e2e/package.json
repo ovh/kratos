@@ -9,7 +9,7 @@
     "text-run": "exit 0"
   },
   "devDependencies": {
-    "@ory/kratos-client": "0.0.0-next.8d3b018594f7",
+    "@ory/kratos-client": "26.2.0",
     "@types/node": "^16.9.6",
     "@types/yamljs": "^0.2.31",
     "chrome-remote-interface": "0.31.2",
@@ -18,7 +18,7 @@
     "got": "^11.8.2",
     "otplib": "^12.0.1",
     "typescript": "^4.7.4",
-    "wait-on": "5.3.0",
+    "wait-on": "9.5.1",
     "yamljs": "^0.3.0"
   }
 }
